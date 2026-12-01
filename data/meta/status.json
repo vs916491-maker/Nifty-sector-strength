@@ -1,5 +1,5 @@
 {
-  "run_at_ist": "2026-12-01T12:48:58+05:30",
+  "run_at_ist": "2026-12-01T19:20:28+05:30",
   "constituents": {
     "NIFTY50": {
       "ok": true,
@@ -168,34 +168,35 @@
   },
   "results_calendar": {
     "ok": true,
-    "fetched": 1659,
-    "upcoming": 4,
+    "fetched": 1660,
+    "upcoming": 5,
     "next_7_days": 3
   },
   "universe_size": 763,
   "indices": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
-    "days_without_file": 1,
+    "days_added": 1,
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "days_without_file": 0,
     "unreadable_files": [],
-    "latest_stored": "2026-11-30"
+    "latest_stored": "2026-12-01"
   },
   "stocks": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
-    "days_without_file": 1,
+    "days_added": 1,
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "days_without_file": 0,
     "unreadable_files": [],
-    "latest_stored": "2026-11-30"
+    "latest_stored": "2026-12-01"
   },
   "advance_decline": {
-    "days_added": 0
+    "days_added": 1,
+    "total_days": 785
   },
   "mcap": {
     "ok": true,
-    "date": "2026-11-30",
-    "stocks": 2608
+    "date": "2026-12-01",
+    "stocks": 2605
   },
   "price_jump_check": {
     "big_drops": 126,
