@@ -1,5 +1,5 @@
 {
-  "run_at_ist": "2026-12-01T09:45:57+05:30",
+  "run_at_ist": "2026-12-01T12:48:58+05:30",
   "constituents": {
     "NIFTY50": {
       "ok": true,
@@ -163,13 +163,13 @@
   },
   "corporate_actions": {
     "ok": true,
-    "events": 336,
-    "fetched": 28
+    "events": 337,
+    "fetched": 29
   },
   "results_calendar": {
     "ok": true,
-    "fetched": 1658,
-    "upcoming": 3,
+    "fetched": 1659,
+    "upcoming": 4,
     "next_7_days": 3
   },
   "universe_size": 763,
