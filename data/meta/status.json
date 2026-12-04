@@ -1,5 +1,5 @@
 {
-  "run_at_ist": "2026-12-03T23:59:19+05:30",
+  "run_at_ist": "2026-12-04T19:20:24+05:30",
   "constituents": {
     "NIFTY50": {
       "ok": true,
@@ -162,34 +162,40 @@
     "symbols": 224
   },
   "corporate_actions": {
-    "ok": false
+    "ok": true,
+    "events": 337,
+    "fetched": 28
   },
   "results_calendar": {
-    "ok": false
+    "ok": true,
+    "fetched": 1346,
+    "upcoming": 5,
+    "next_7_days": 3
   },
   "universe_size": 763,
   "indices": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
+    "days_added": 1,
+    "first": "2026-12-04",
+    "last": "2026-12-04",
     "days_without_file": 0,
     "unreadable_files": [],
-    "latest_stored": "2026-12-03"
+    "latest_stored": "2026-12-04"
   },
   "stocks": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
+    "days_added": 1,
+    "first": "2026-12-04",
+    "last": "2026-12-04",
     "days_without_file": 0,
     "unreadable_files": [],
-    "latest_stored": "2026-12-03"
+    "latest_stored": "2026-12-04"
   },
   "advance_decline": {
-    "days_added": 0
+    "days_added": 1,
+    "total_days": 788
   },
   "mcap": {
     "ok": true,
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "stocks": 2608
   },
   "price_jump_check": {
@@ -234,9 +240,6 @@
     "DIGITAL": "Nifty India Digital",
     "TOURISM": "Nifty India Tourism"
   },
-  "problems": [
-    "Corporate actions: BlockedError: Failed after 3 attempts: https://www.nseindia.com/api/corporates-corporateActions?index=equities&from_date=05-08-2026&to_date=03-11-2026 (403 for https://www.nseindia.",
-    "Results calendar: BlockedError: Failed after 3 attempts: https://www.nseindia.com/api/event-calendar?index=equities&from_date=03-11-2026&to_date=01-02-2027 (403 for https://www.nseindia.com/api/event-"
-  ],
-  "requests_made": 42
+  "problems": [],
+  "requests_made": 41
 }
