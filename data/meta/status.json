@@ -1,5 +1,5 @@
 {
-  "run_at_ist": "2026-12-05T05:02:18+05:30",
+  "run_at_ist": "2026-12-07T19:20:31+05:30",
   "constituents": {
     "NIFTY50": {
       "ok": true,
@@ -8,12 +8,12 @@
     },
     "NIFTY500": {
       "ok": true,
-      "stocks": 501,
+      "stocks": 500,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv"
     },
     "TOTALMKT": {
       "ok": true,
-      "stocks": 752,
+      "stocks": 751,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftytotalmarket_list.csv"
     },
     "AUTO": {
@@ -168,34 +168,35 @@
   },
   "results_calendar": {
     "ok": true,
-    "fetched": 1132,
+    "fetched": 761,
     "upcoming": 5,
-    "next_7_days": 3
+    "next_7_days": 2
   },
-  "universe_size": 763,
+  "universe_size": 762,
   "indices": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
-    "days_without_file": 1,
+    "days_added": 1,
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "days_without_file": 2,
     "unreadable_files": [],
-    "latest_stored": "2026-12-04"
+    "latest_stored": "2026-12-07"
   },
   "stocks": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
-    "days_without_file": 1,
+    "days_added": 1,
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "days_without_file": 2,
     "unreadable_files": [],
-    "latest_stored": "2026-12-04"
+    "latest_stored": "2026-12-07"
   },
   "advance_decline": {
-    "days_added": 0
+    "days_added": 1,
+    "total_days": 789
   },
   "mcap": {
     "ok": true,
-    "date": "2026-12-04",
-    "stocks": 2608
+    "date": "2026-12-07",
+    "stocks": 2611
   },
   "price_jump_check": {
     "big_drops": 126,
@@ -240,5 +241,5 @@
     "TOURISM": "Nifty India Tourism"
   },
   "problems": [],
-  "requests_made": 44
+  "requests_made": 45
 }
