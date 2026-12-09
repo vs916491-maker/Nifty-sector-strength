@@ -1,5 +1,5 @@
 {
-  "run_at_ist": "2026-12-09T07:38:56+05:30",
+  "run_at_ist": "2026-12-09T19:20:20+05:30",
   "constituents": {
     "NIFTY50": {
       "ok": true,
@@ -174,28 +174,29 @@
   },
   "universe_size": 762,
   "indices": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
-    "days_without_file": 1,
+    "days_added": 1,
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "days_without_file": 0,
     "unreadable_files": [],
-    "latest_stored": "2026-12-08"
+    "latest_stored": "2026-12-09"
   },
   "stocks": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
-    "days_without_file": 1,
+    "days_added": 1,
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "days_without_file": 0,
     "unreadable_files": [],
-    "latest_stored": "2026-12-08"
+    "latest_stored": "2026-12-09"
   },
   "advance_decline": {
-    "days_added": 0
+    "days_added": 1,
+    "total_days": 791
   },
   "mcap": {
     "ok": true,
-    "date": "2026-12-08",
-    "stocks": 2609
+    "date": "2026-12-09",
+    "stocks": 2611
   },
   "price_jump_check": {
     "big_drops": 126,
