@@ -1,5 +1,5 @@
 {
-  "run_at_ist": "2026-12-11T22:20:26+05:30",
+  "run_at_ist": "2026-12-12T12:17:36+05:30",
   "constituents": {
     "NIFTY50": {
       "ok": true,
@@ -162,13 +162,11 @@
     "symbols": 224
   },
   "corporate_actions": {
-    "ok": true,
-    "events": 338,
-    "fetched": 29
+    "ok": false
   },
   "results_calendar": {
     "ok": true,
-    "fetched": 704,
+    "fetched": 654,
     "upcoming": 3,
     "next_7_days": 0
   },
@@ -177,7 +175,7 @@
     "days_added": 0,
     "first": null,
     "last": null,
-    "days_without_file": 0,
+    "days_without_file": 1,
     "unreadable_files": [],
     "latest_stored": "2026-12-11"
   },
@@ -185,7 +183,7 @@
     "days_added": 0,
     "first": null,
     "last": null,
-    "days_without_file": 0,
+    "days_without_file": 1,
     "unreadable_files": [],
     "latest_stored": "2026-12-11"
   },
@@ -239,6 +237,8 @@
     "DIGITAL": "Nifty India Digital",
     "TOURISM": "Nifty India Tourism"
   },
-  "problems": [],
-  "requests_made": 39
+  "problems": [
+    "Corporate actions: BlockedError: Failed after 3 attempts: https://www.nseindia.com/api/corporates-corporateActions?index=equities&from_date=13-11-2026&to_date=10-02-2027 (HTML instead of CSV for https"
+  ],
+  "requests_made": 43
 }
