@@ -1,5 +1,5 @@
 {
-  "run_at_ist": "2026-12-14T22:20:23+05:30",
+  "run_at_ist": "2026-12-15T16:29:55+05:30",
   "constituents": {
     "NIFTY50": {
       "ok": true,
@@ -163,13 +163,13 @@
   },
   "corporate_actions": {
     "ok": true,
-    "events": 338,
-    "fetched": 29
+    "events": 339,
+    "fetched": 30
   },
   "results_calendar": {
     "ok": true,
-    "fetched": 223,
-    "upcoming": 4,
+    "fetched": 33,
+    "upcoming": 5,
     "next_7_days": 1
   },
   "universe_size": 762,
@@ -177,7 +177,7 @@
     "days_added": 0,
     "first": null,
     "last": null,
-    "days_without_file": 0,
+    "days_without_file": 1,
     "unreadable_files": [],
     "latest_stored": "2026-12-14"
   },
@@ -185,7 +185,7 @@
     "days_added": 0,
     "first": null,
     "last": null,
-    "days_without_file": 0,
+    "days_without_file": 1,
     "unreadable_files": [],
     "latest_stored": "2026-12-14"
   },
@@ -240,5 +240,5 @@
     "TOURISM": "Nifty India Tourism"
   },
   "problems": [],
-  "requests_made": 39
+  "requests_made": 41
 }
