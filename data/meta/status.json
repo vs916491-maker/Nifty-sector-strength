@@ -1,5 +1,5 @@
 {
-  "run_at_ist": "2026-12-23T03:11:58+05:30",
+  "run_at_ist": "2026-12-23T19:20:27+05:30",
   "constituents": {
     "NIFTY50": {
       "ok": true,
@@ -168,38 +168,39 @@
   },
   "results_calendar": {
     "ok": true,
-    "fetched": 54,
-    "upcoming": 30,
+    "fetched": 65,
+    "upcoming": 41,
     "next_7_days": 9
   },
   "universe_size": 762,
   "indices": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
-    "days_without_file": 1,
+    "days_added": 1,
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "days_without_file": 0,
     "unreadable_files": [],
-    "latest_stored": "2026-12-22"
+    "latest_stored": "2026-12-23"
   },
   "stocks": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
-    "days_without_file": 1,
+    "days_added": 1,
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "days_without_file": 0,
     "unreadable_files": [],
-    "latest_stored": "2026-12-22"
+    "latest_stored": "2026-12-23"
   },
   "advance_decline": {
-    "days_added": 0
+    "days_added": 1,
+    "total_days": 801
   },
   "mcap": {
     "ok": true,
-    "date": "2026-12-22",
-    "stocks": 2624
+    "date": "2026-12-23",
+    "stocks": 2626
   },
   "price_jump_check": {
-    "big_drops": 127,
-    "explained_by_split_bonus": 124,
+    "big_drops": 128,
+    "explained_by_split_bonus": 125,
     "unexplained": [
       "2026-09-02 INDIAGLYCO 0.21",
       "2026-09-24 POLICYBZR 0.64",
