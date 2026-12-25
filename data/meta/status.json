@@ -1,5 +1,5 @@
 {
-  "run_at_ist": "2026-12-25T03:04:51+05:30",
+  "run_at_ist": "2026-12-25T19:21:30+05:30",
   "constituents": {
     "NIFTY50": {
       "ok": true,
@@ -168,9 +168,9 @@
   },
   "results_calendar": {
     "ok": true,
-    "fetched": 71,
-    "upcoming": 49,
-    "next_7_days": 7
+    "fetched": 76,
+    "upcoming": 54,
+    "next_7_days": 8
   },
   "universe_size": 762,
   "indices": {
