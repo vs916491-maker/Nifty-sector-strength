@@ -1,5 +1,4 @@
 symbol,date,purpose
-SETCO,2026-11-27,Financial Results/Other business matters
 BRNL,2026-11-28,Financial Results
 NDRINVIT,2026-11-28,Other business matters
 HEADSUP,2026-12-02,Financial Results
@@ -26,7 +25,9 @@ MONOMARK,2026-12-30,Financial Results
 UJINPHARMA,2026-12-30,Financial Results
 SRGHFL,2026-12-31,Financial Results
 PRISMOYO,2027-01-07,Financial Results
+PLASTIBLEN,2027-01-08,Financial Results
 CRAMC,2027-01-11,Financial Results
+ICICIAMC,2027-01-11,Financial Results
 GMBREW,2027-01-12,Financial Results
 HCLTECH,2027-01-12,Financial Results/Dividend
 TCS,2027-01-12,Financial Results/Dividend
@@ -36,6 +37,7 @@ INFY,2027-01-13,Financial Results
 TATATECH,2027-01-13,Financial Results
 ANGELONE,2027-01-14,Financial Results
 CEATLTD,2027-01-14,Financial Results/Other business matters
+HDBFS,2027-01-14,Financial Results
 HDFCAMC,2027-01-14,Financial Results
 AXISBANK,2027-01-16,Financial Results
 HDFCBANK,2027-01-16,Financial Results
@@ -44,30 +46,40 @@ INDIACEM,2027-01-16,Financial Results/Other business matters
 ULTRACEMCO,2027-01-18,Financial Results
 LTTS,2027-01-19,Financial Results
 DRREDDY,2027-01-21,Financial Results
+GLOBUSSPR,2027-01-21,Financial Results
 MANKIND,2027-01-21,Financial Results
 UTIAMC,2027-01-21,Financial Results/Other business matters
+ATUL,2027-01-22,Financial Results
 CIPLA,2027-01-22,Financial Results
 COFORGE,2027-01-22,Financial Results
 MASTEK,2027-01-22,Financial Results
 INDUSINDBK,2027-01-23,Financial Results
 KOTAKBANK,2027-01-23,Financial Results
 CAMS,2027-01-25,Financial Results/Dividend
+MAHLOG,2027-01-25,Financial Results/Other business matters
 SHREDIGCEM,2027-01-27,Financial Results
 BIKAJI,2027-01-28,Financial Results/Other business matters
+BLUESTARCO,2027-01-28,Financial Results
 MAHLIFE,2027-01-28,Financial Results/Other business matters
 MEDPLUS,2027-01-28,Financial Results
+MHRIL,2027-01-28,Financial Results
 NAVINFLUOR,2027-01-28,Financial Results
 TTKPRESTIG,2027-01-28,Financial Results
 BBL,2027-01-29,Financial Results
 DABUR,2027-01-29,Financial Results
+EXIDEIND,2027-01-29,Financial Results
 NESTLEIND,2027-01-29,Financial Results
+PAKKA,2027-01-30,Financial Results/Other business matters
 LALPATHLAB,2027-02-02,Financial Results/Other business matters
 M&M,2027-02-02,Financial Results/Other business matters
 BOSCHLTD,2027-02-03,Financial Results/Other business matters
 FRACTAL,2027-02-03,Financial Results
+KANSAINER,2027-02-03,Financial Results
+STARHEALTH,2027-02-04,Financial Results
 ARE&M,2027-02-05,Financial Results
 TVTODAY,2027-02-05,Financial Results
 BASF,2027-02-10,Financial Results
 ENDURANCE,2027-02-10,Financial Results
+MFSL,2027-02-10,Financial Results
 MINDTECK,2027-02-10,Financial Results/Other business matters
 HINDALCO,2027-02-12,Financial Results
