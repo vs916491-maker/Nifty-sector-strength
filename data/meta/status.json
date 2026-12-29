@@ -1,5 +1,5 @@
 {
-  "run_at_ist": "2026-12-29T06:18:09+05:30",
+  "run_at_ist": "2026-12-29T19:20:24+05:30",
   "constituents": {
     "NIFTY50": {
       "ok": true,
@@ -89,7 +89,7 @@
     "CHEMICALS": {
       "ok": true,
       "stocks": 20,
-      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyChemicals_list.csv"
+      "source": "https://www.niftyindices.com/IndexConstituent/ind_niftychemicals_list.csv"
     },
     "ENERGY": {
       "ok": true,
@@ -132,8 +132,9 @@
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyindiadefence_list.csv"
     },
     "CAPMKT": {
-      "ok": false,
-      "kept_old_file": true
+      "ok": true,
+      "stocks": 17,
+      "source": "https://www.niftyindices.com/IndexConstituent/ind_niftycapitalmarkets_list.csv"
     },
     "MFG": {
       "ok": true,
@@ -141,8 +142,9 @@
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyindiamanufacturing_list.csv"
     },
     "HOUSING": {
-      "ok": false,
-      "kept_old_file": true
+      "ok": true,
+      "stocks": 50,
+      "source": "https://www.niftyindices.com/IndexConstituent/ind_niftyhousing_list.csv"
     },
     "DIGITAL": {
       "ok": true,
@@ -166,34 +168,35 @@
   },
   "results_calendar": {
     "ok": true,
-    "fetched": 87,
-    "upcoming": 67,
-    "next_7_days": 6
+    "fetched": 101,
+    "upcoming": 81,
+    "next_7_days": 7
   },
   "universe_size": 762,
   "indices": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
-    "days_without_file": 1,
+    "days_added": 1,
+    "first": "2026-12-29",
+    "last": "2026-12-29",
+    "days_without_file": 0,
     "unreadable_files": [],
-    "latest_stored": "2026-12-28"
+    "latest_stored": "2026-12-29"
   },
   "stocks": {
-    "days_added": 0,
-    "first": null,
-    "last": null,
-    "days_without_file": 1,
+    "days_added": 1,
+    "first": "2026-12-29",
+    "last": "2026-12-29",
+    "days_without_file": 0,
     "unreadable_files": [],
-    "latest_stored": "2026-12-28"
+    "latest_stored": "2026-12-29"
   },
   "advance_decline": {
-    "days_added": 0
+    "days_added": 1,
+    "total_days": 804
   },
   "mcap": {
     "ok": true,
-    "date": "2026-12-28",
-    "stocks": 2635
+    "date": "2026-12-29",
+    "stocks": 2633
   },
   "price_jump_check": {
     "big_drops": 128,
@@ -237,8 +240,6 @@
     "DIGITAL": "Nifty India Digital",
     "TOURISM": "Nifty India Tourism"
   },
-  "problems": [
-    "Constituent list not found: CAPMKT, HOUSING"
-  ],
-  "requests_made": 51
+  "problems": [],
+  "requests_made": 41
 }
