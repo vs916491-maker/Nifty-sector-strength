@@ -15,21 +15,11 @@ NIFTY100 Quality 30
 NIFTY200 Quality 30
 NIFTY50 Equal Weight
 NIFTY500 Value 50
-Nifty 10 yr Benchmark G-Sec
-Nifty 10 yr Benchmark G-Sec (Clean Price)
 Nifty 100
 Nifty 1000
-Nifty 11-15 yr G-Sec Index
-Nifty 15 yr and above G-Sec Index
-Nifty 1D Rate Index
 Nifty 200
-Nifty 4-8 yr G-Sec Index
 Nifty 50
-Nifty 50 Arbitrage
-Nifty 50 Futures Index
-Nifty 50 Futures TR Index
 Nifty 500
-Nifty 8-13 yr G-Sec
 Nifty AI Catalysts
 Nifty Alpha 50
 Nifty Auto
@@ -41,7 +31,6 @@ Nifty Cement
 Nifty Chemicals
 Nifty Commercial & Transport Services
 Nifty Commodities
-Nifty Composite G-sec Index
 Nifty Conglomerate 50
 Nifty Construction
 Nifty Consumer Durables
